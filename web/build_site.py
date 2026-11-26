@@ -3,6 +3,7 @@
 from pathlib import Path
 import hashlib
 import json
+import re
 import shutil
 import urllib.request
 import zipfile
@@ -18,10 +19,17 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / 'static', DIST)
+    # Version module imports together so browsers never mix editor releases.
+    module_version = hashlib.sha256(b''.join(file.read_bytes() for file in sorted((DIST).glob('*.m*js')))
+                                    + (DIST / 'app.js').read_bytes()).hexdigest()[:12]
+    for file in [DIST / 'app.js', *DIST.glob('*.mjs')]:
+        file.write_text(re.sub(r"(['\"])(\./[^'\"]+\.(?:mjs|js))\1",
+                               lambda match: f'{match[1]}{match[2]}?v={module_version}{match[1]}', file.read_text()))
     index = DIST / 'index.html'
     style_version = hashlib.sha256((DIST / 'style.css').read_bytes()).hexdigest()[:12]
     index.write_text(index.read_text()
                      .replace('<html lang="en">', '<html lang="en" data-runtime="browser">')
+                     .replace('./app.js"', f'./app.js?v={module_version}"')
                      .replace('./style.css"', f'./style.css?v={style_version}"'))
     vendor = DIST / 'vendor'
     vendor.mkdir()

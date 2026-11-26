@@ -69,7 +69,9 @@ Office Script rules. Add or remove rows as needed. A loss is optional;
 for classification, place Softmax immediately before CELoss.
 
 Supported operations: Linear, ReLU, Tanh, exact GELU, LayerNorm, Softmax, Flatten,
-CELoss, and MSELoss. Images must start with Flatten. Image Dims is the side length;
+CELoss, and MSELoss. Image and tinyDigits inputs automatically start with a
+protected Flatten layer; its delete control is hidden, and new layers go after it.
+Image Dims is the side length;
 tinyDigits uses the original 110 samples with 5 × 5 pixels and requires 10 outputs
 in its final Linear layer. The generator rejects invalid configurations.
 Each tinyDigits image has class (0–9) and sample (0–10) dropdowns, matching
