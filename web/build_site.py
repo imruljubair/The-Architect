@@ -19,7 +19,10 @@ def main():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / 'static', DIST)
     index = DIST / 'index.html'
-    index.write_text(index.read_text().replace('<html lang="en">', '<html lang="en" data-runtime="browser">'))
+    style_version = hashlib.sha256((DIST / 'style.css').read_bytes()).hexdigest()[:12]
+    index.write_text(index.read_text()
+                     .replace('<html lang="en">', '<html lang="en" data-runtime="browser">')
+                     .replace('./style.css"', f'./style.css?v={style_version}"'))
     vendor = DIST / 'vendor'
     vendor.mkdir()
     with urllib.request.urlopen(WHEEL_URL, timeout=60) as response:
