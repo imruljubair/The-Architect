@@ -2,6 +2,15 @@
 
 # The Architect
 
+**[Open the web app](https://imruljubair.github.io/The-Architect/)** to configure a
+forward network and generate its Excel Blueprint without Office Scripts.
+Randomize, middle-layer insertion, the network diagram, tinyDigits browsing,
+and downloadable PyTorch code are included. The Python generator runs inside
+your browser; the first generation loads its runtime and libraries.
+
+The web app source lives in [`web/`](web/). Changes there deploy through GitHub
+Pages automatically. See [web development instructions](web/README.md).
+
 Interactive forward-pass deep-learning mathematics in Microsoft Excel, preserving the original workbook layout
 and all three original buttons: **🎲 Randomize**, **↺ Clear**, and **▶ Run**.
 The backpropagation checkbox is disabled, and backward-pass, parameter-update,

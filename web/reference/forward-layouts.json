@@ -1,0 +1,4029 @@
+{
+  "classification": {
+    "layers": [
+      [
+        "Rand",
+        5,
+        6
+      ],
+      [
+        "Linear",
+        4,
+        ""
+      ],
+      [
+        "ReLU",
+        "",
+        ""
+      ],
+      [
+        "Linear",
+        3,
+        ""
+      ],
+      [
+        "Softmax",
+        "",
+        ""
+      ],
+      [
+        "CELoss",
+        "",
+        ""
+      ]
+    ],
+    "names": {
+      "ohe": {
+        "r": 13,
+        "c": 10,
+        "nr": 3,
+        "nc": 6
+      },
+      "X": {
+        "r": 4,
+        "c": 10,
+        "nr": 6,
+        "nc": 6
+      },
+      "W_0": {
+        "r": 19,
+        "c": 3,
+        "nr": 4,
+        "nc": 6
+      },
+      "X_0": {
+        "r": 19,
+        "c": 10,
+        "nr": 4,
+        "nc": 6
+      },
+      "X_1": {
+        "r": 27,
+        "c": 10,
+        "nr": 5,
+        "nc": 6
+      },
+      "W_2": {
+        "r": 36,
+        "c": 4,
+        "nr": 3,
+        "nc": 5
+      },
+      "X_2": {
+        "r": 36,
+        "c": 10,
+        "nr": 3,
+        "nc": 6
+      },
+      "X_3": {
+        "r": 49,
+        "c": 10,
+        "nr": 3,
+        "nc": 6
+      },
+      "LossMean": {
+        "r": 66,
+        "c": 10,
+        "nr": 1,
+        "nc": 2
+      },
+      "L_4": {
+        "r": 64,
+        "c": 10,
+        "nr": 1,
+        "nc": 6
+      },
+      "code_layer_0": {
+        "r": 17,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_1": {
+        "r": 18,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_2": {
+        "r": 19,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "lossfn": {
+        "r": 22,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_3": {
+        "r": 22,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_4": {
+        "r": 22,
+        "c": 24,
+        "nr": 1,
+        "nc": 22
+      },
+      "torchcode": {
+        "r": 10,
+        "c": 20,
+        "nr": 16,
+        "nc": 26
+      }
+    },
+    "cells": [
+      [
+        "17,10",
+        {
+          "value": "X₀ = Linear(X)"
+        }
+      ],
+      [
+        "17,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "18,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "19,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "20,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "21,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "22,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "23,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "25,10",
+        {
+          "value": "X₁ = ReLU(X₀)"
+        }
+      ],
+      [
+        "25,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "26,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "27,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "28,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "29,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "30,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "31,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "32,0",
+        {
+          "value": "1. ReLU"
+        }
+      ],
+      [
+        "34,10",
+        {
+          "value": "X₂ = Linear(X₁)"
+        }
+      ],
+      [
+        "34,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "35,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "36,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "37,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "38,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "39,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "41,10",
+        {
+          "value": "X₃ = Softmax(X₂)"
+        }
+      ],
+      [
+        "41,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "42,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "43,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "44,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "45,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "46,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "47,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "48,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "49,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "50,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "51,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "52,0",
+        {
+          "value": "3. Softmax"
+        }
+      ],
+      [
+        "54,10",
+        {
+          "value": "L₄ = CELoss(X₃)"
+        }
+      ],
+      [
+        "54,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "55,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "56,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "57,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "58,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "59,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "60,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "61,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "62,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "63,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "64,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "65,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "66,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "67,0",
+        {
+          "value": "4. CELoss"
+        }
+      ],
+      [
+        "1,1",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,2",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,3",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,4",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,5",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,6",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,7",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,8",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,9",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,10",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,11",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,12",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,13",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,14",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,15",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,16",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,17",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,19",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,20",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,21",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,22",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,23",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,24",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,25",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,26",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,27",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,28",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,29",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,30",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,31",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,32",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,33",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,34",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,35",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,36",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,37",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,38",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,39",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,40",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,41",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,42",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,43",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,44",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,45",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "17,24",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,25",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,26",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,27",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,28",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,29",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,30",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,31",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,32",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,33",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,34",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,35",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,36",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,37",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,38",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,39",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,40",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,41",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,42",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,43",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,44",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "17,45",
+        {
+          "value": "    nn.Linear(5,4),"
+        }
+      ],
+      [
+        "18,24",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,25",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,26",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,27",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,28",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,29",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,30",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,31",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,32",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,33",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,34",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,35",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,36",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,37",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,38",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,39",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,40",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,41",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,42",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,43",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,44",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "18,45",
+        {
+          "value": "    nn.ReLU(),"
+        }
+      ],
+      [
+        "19,24",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,25",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,26",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,27",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,28",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,29",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,30",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,31",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,32",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,33",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,34",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,35",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,36",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,37",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,38",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,39",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,40",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,41",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,42",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,43",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,44",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "19,45",
+        {
+          "value": "    nn.Linear(4,3)"
+        }
+      ],
+      [
+        "23,24",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,25",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,26",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,27",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,28",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,29",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,30",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,31",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,32",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,33",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,34",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,35",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,36",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,37",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,38",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,39",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,40",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,41",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,42",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,43",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,44",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "23,45",
+        {
+          "value": "# Forward pass"
+        }
+      ]
+    ]
+  },
+  "regression": {
+    "layers": [
+      [
+        "Rand",
+        3,
+        2
+      ],
+      [
+        "Linear",
+        4,
+        ""
+      ],
+      [
+        "Tanh",
+        "",
+        ""
+      ],
+      [
+        "Linear",
+        2,
+        ""
+      ],
+      [
+        "MSELoss",
+        "",
+        ""
+      ]
+    ],
+    "names": {
+      "ohe": {
+        "r": 11,
+        "c": 9,
+        "nr": 2,
+        "nc": 2
+      },
+      "X": {
+        "r": 4,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "W_0": {
+        "r": 16,
+        "c": 4,
+        "nr": 4,
+        "nc": 4
+      },
+      "X_0": {
+        "r": 16,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "X_1": {
+        "r": 34,
+        "c": 9,
+        "nr": 5,
+        "nc": 2
+      },
+      "W_2": {
+        "r": 43,
+        "c": 3,
+        "nr": 2,
+        "nc": 5
+      },
+      "X_2": {
+        "r": 43,
+        "c": 9,
+        "nr": 2,
+        "nc": 2
+      },
+      "LossMean": {
+        "r": 57,
+        "c": 9,
+        "nr": 1,
+        "nc": 2
+      },
+      "X_3": {
+        "r": 55,
+        "c": 9,
+        "nr": 1,
+        "nc": 2
+      },
+      "code_layer_0": {
+        "r": 15,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_1": {
+        "r": 16,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_2": {
+        "r": 17,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "lossfn": {
+        "r": 20,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_3": {
+        "r": 23,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "torchcode": {
+        "r": 8,
+        "c": 15,
+        "nr": 16,
+        "nc": 26
+      }
+    },
+    "cells": [
+      [
+        "14,9",
+        {
+          "value": "X₀ = Linear(X)"
+        }
+      ],
+      [
+        "14,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "15,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "16,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "17,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "18,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "19,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "20,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "22,9",
+        {
+          "value": "X₁ = Tanh(X₀)"
+        }
+      ],
+      [
+        "22,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "23,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "24,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "25,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "26,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "27,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "28,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "29,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "30,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "31,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "32,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "33,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "34,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "35,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "36,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "37,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "38,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "39,0",
+        {
+          "value": "1. Tanh"
+        }
+      ],
+      [
+        "41,9",
+        {
+          "value": "X₂ = Linear(X₁)"
+        }
+      ],
+      [
+        "41,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "42,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "43,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "44,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "45,0",
+        {
+          "value": "2. Linear"
+        }
+      ],
+      [
+        "47,9",
+        {
+          "value": "X₃ = MSELoss(X₂)"
+        }
+      ],
+      [
+        "47,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "48,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "49,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "50,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "51,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "52,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "53,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "54,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "55,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "56,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "57,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "58,0",
+        {
+          "value": "3. MSELoss"
+        }
+      ],
+      [
+        "1,1",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,2",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,3",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,4",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,5",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,6",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,7",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,8",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,9",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,10",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,11",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,12",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,14",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,15",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,16",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,17",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,18",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,19",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,20",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,21",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,22",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,23",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,24",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,25",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,26",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,27",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,28",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,29",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,30",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,31",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,32",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,33",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,34",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,35",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,36",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,37",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,38",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,39",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,40",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "15,19",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,20",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,21",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,22",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,23",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,24",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,25",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,26",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,27",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,28",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,29",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,30",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,31",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,32",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,33",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,34",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,35",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,36",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,37",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,38",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,39",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,40",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "16,19",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,20",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,21",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,22",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,23",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,24",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,25",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,26",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,27",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,28",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,29",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,30",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,31",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,32",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,33",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,34",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,35",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,36",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,37",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,38",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,39",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "16,40",
+        {
+          "value": "    nn.Tanh(),"
+        }
+      ],
+      [
+        "17,19",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,20",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,21",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,22",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,23",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,24",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,25",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,26",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,27",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,28",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,29",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,30",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,31",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,32",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,33",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,34",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,35",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,36",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,37",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,38",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,39",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "17,40",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "20,19",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,20",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,21",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,22",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,23",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,24",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,25",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,26",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,27",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,28",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,29",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,30",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,31",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,32",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,33",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,34",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,35",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,36",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,37",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,38",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,39",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "20,40",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,19",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,20",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,21",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,22",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,23",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,24",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,25",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,26",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,27",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,28",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,29",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,30",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,31",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,32",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,33",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,34",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,35",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,36",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,37",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,38",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,39",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "21,40",
+        {
+          "value": "# Forward pass"
+        }
+      ]
+    ]
+  },
+  "normalization": {
+    "layers": [
+      [
+        "Rand",
+        3,
+        2
+      ],
+      [
+        "Linear",
+        4,
+        ""
+      ],
+      [
+        "LayerNorm",
+        "",
+        ""
+      ],
+      [
+        "GELU",
+        "",
+        ""
+      ],
+      [
+        "Linear",
+        2,
+        ""
+      ],
+      [
+        "MSELoss",
+        "",
+        ""
+      ]
+    ],
+    "names": {
+      "ohe": {
+        "r": 11,
+        "c": 9,
+        "nr": 2,
+        "nc": 2
+      },
+      "X": {
+        "r": 4,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "W_0": {
+        "r": 16,
+        "c": 4,
+        "nr": 4,
+        "nc": 4
+      },
+      "X_0": {
+        "r": 16,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "X_1": {
+        "r": 28,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "X_2": {
+        "r": 41,
+        "c": 9,
+        "nr": 5,
+        "nc": 2
+      },
+      "erf_2": {
+        "r": 36,
+        "c": 9,
+        "nr": 4,
+        "nc": 2
+      },
+      "W_3": {
+        "r": 50,
+        "c": 3,
+        "nr": 2,
+        "nc": 5
+      },
+      "X_3": {
+        "r": 50,
+        "c": 9,
+        "nr": 2,
+        "nc": 2
+      },
+      "LossMean": {
+        "r": 64,
+        "c": 9,
+        "nr": 1,
+        "nc": 2
+      },
+      "X_4": {
+        "r": 62,
+        "c": 9,
+        "nr": 1,
+        "nc": 2
+      },
+      "code_layer_0": {
+        "r": 15,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_1": {
+        "r": 16,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_2": {
+        "r": 17,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_3": {
+        "r": 18,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "lossfn": {
+        "r": 21,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "code_layer_4": {
+        "r": 24,
+        "c": 19,
+        "nr": 1,
+        "nc": 22
+      },
+      "torchcode": {
+        "r": 8,
+        "c": 15,
+        "nr": 17,
+        "nc": 26
+      }
+    },
+    "cells": [
+      [
+        "14,9",
+        {
+          "value": "X₀ = Linear(X)"
+        }
+      ],
+      [
+        "14,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "15,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "16,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "17,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "18,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "19,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "20,0",
+        {
+          "value": "0. Linear"
+        }
+      ],
+      [
+        "22,9",
+        {
+          "value": "X₁ = LayerNorm(X₀)"
+        }
+      ],
+      [
+        "22,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "23,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "24,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "25,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "26,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "27,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "28,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "29,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "30,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "31,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "32,0",
+        {
+          "value": "1. LayerNorm"
+        }
+      ],
+      [
+        "34,9",
+        {
+          "value": "X₂ = GELU(X₁)"
+        }
+      ],
+      [
+        "34,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "35,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "36,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "37,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "38,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "39,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "40,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "41,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "42,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "43,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "44,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "45,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "46,0",
+        {
+          "value": "2. GELU"
+        }
+      ],
+      [
+        "48,9",
+        {
+          "value": "X₃ = Linear(X₂)"
+        }
+      ],
+      [
+        "48,0",
+        {
+          "value": "3. Linear"
+        }
+      ],
+      [
+        "49,0",
+        {
+          "value": "3. Linear"
+        }
+      ],
+      [
+        "50,0",
+        {
+          "value": "3. Linear"
+        }
+      ],
+      [
+        "51,0",
+        {
+          "value": "3. Linear"
+        }
+      ],
+      [
+        "52,0",
+        {
+          "value": "3. Linear"
+        }
+      ],
+      [
+        "54,9",
+        {
+          "value": "X₄ = MSELoss(X₃)"
+        }
+      ],
+      [
+        "54,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "55,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "56,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "57,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "58,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "59,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "60,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "61,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "62,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "63,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "64,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "65,0",
+        {
+          "value": "4. MSELoss"
+        }
+      ],
+      [
+        "1,1",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,2",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,3",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,4",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,5",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,6",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,7",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,8",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,9",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,10",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,11",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,12",
+        {
+          "value": "Forward ▼"
+        }
+      ],
+      [
+        "1,14",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,15",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,16",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,17",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,18",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,19",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,20",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,21",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,22",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,23",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,24",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,25",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,26",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,27",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,28",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,29",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,30",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,31",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,32",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,33",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,34",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,35",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,36",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,37",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,38",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,39",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "1,40",
+        {
+          "value": "PyTorch Code"
+        }
+      ],
+      [
+        "15,19",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,20",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,21",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,22",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,23",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,24",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,25",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,26",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,27",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,28",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,29",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,30",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,31",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,32",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,33",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,34",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,35",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,36",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,37",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,38",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,39",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "15,40",
+        {
+          "value": "    nn.Linear(3,4),"
+        }
+      ],
+      [
+        "16,19",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,20",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,21",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,22",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,23",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,24",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,25",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,26",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,27",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,28",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,29",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,30",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,31",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,32",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,33",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,34",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,35",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,36",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,37",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,38",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,39",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "16,40",
+        {
+          "value": "    nn.LayerNorm(4),"
+        }
+      ],
+      [
+        "17,19",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,20",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,21",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,22",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,23",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,24",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,25",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,26",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,27",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,28",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,29",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,30",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,31",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,32",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,33",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,34",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,35",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,36",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,37",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,38",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,39",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "17,40",
+        {
+          "value": "    nn.GELU(),"
+        }
+      ],
+      [
+        "18,19",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,20",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,21",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,22",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,23",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,24",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,25",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,26",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,27",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,28",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,29",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,30",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,31",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,32",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,33",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,34",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,35",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,36",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,37",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,38",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,39",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "18,40",
+        {
+          "value": "    nn.Linear(4,2)"
+        }
+      ],
+      [
+        "21,19",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,20",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,21",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,22",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,23",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,24",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,25",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,26",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,27",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,28",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,29",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,30",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,31",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,32",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,33",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,34",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,35",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,36",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,37",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,38",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,39",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "21,40",
+        {
+          "value": "loss_fn = nn.MSELoss()"
+        }
+      ],
+      [
+        "22,19",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,20",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,21",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,22",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,23",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,24",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,25",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,26",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,27",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,28",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,29",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,30",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,31",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,32",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,33",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,34",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,35",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,36",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,37",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,38",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,39",
+        {
+          "value": "# Forward pass"
+        }
+      ],
+      [
+        "22,40",
+        {
+          "value": "# Forward pass"
+        }
+      ]
+    ]
+  }
+}

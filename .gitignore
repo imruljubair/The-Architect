@@ -1,3 +1,8 @@
 node_modules/
 ~$*.xlsx
 .DS_Store
+web/dist/
+web/.venv/
+__pycache__/
+.pytest_cache/
+.artifacts/
